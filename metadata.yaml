@@ -21,7 +21,7 @@ resources:
     type: oci-image
     description: Profile controller image
     auto-fetch: true
-    upstream-source: docker.io/charmedkubeflow/profile-controller:2.0.1-ambient-48d6719-20261124085231
+    upstream-source: docker.io/charmedkubeflow/profile-controller:2.0.1-ambient-0d3c8fd-20261201051901
   kfam-image:
     type: oci-image
     description: Access Management image
