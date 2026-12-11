@@ -21,8 +21,6 @@ resources:
     type: oci-image
     description: Profile controller image
     auto-fetch: true
-    # TODO: Replace image with upstream image or rock
-    # once https://github.com/kubeflow/dashboard/pull/127 is merged
     upstream-source: docker.io/charmedkubeflow/profile-controller:2.0.1-ambient-2fede66-20261211142150
   kfam-image:
     type: oci-image
