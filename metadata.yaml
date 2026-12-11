@@ -28,7 +28,7 @@ resources:
     type: oci-image
     description: Access Management image
     auto-fetch: true
-    upstream-source: docker.io/charmedkubeflow/kfam:2.0.1-8079e28-20261207150304
+    upstream-source: docker.io/charmedkubeflow/kfam:2.0.1-2fede66-20261211142153
 provides:
   provide-cmr-mesh:
     interface: cross_model_mesh
